@@ -31,7 +31,7 @@ export default function Hero() {
             </p>
 
             <div className={styles.heroCtas}>
-              <Link href="/#services" className="btn btn-primary btn-lg">
+              <Link href="/doctors" className="btn btn-primary btn-lg">
                 Book a Consultation
               </Link>
               <Link href="/services/ambulance" className="btn btn-ghost btn-lg">
