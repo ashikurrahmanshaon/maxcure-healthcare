@@ -1,0 +1,262 @@
+.page { padding-top: 68px; min-height: 100vh; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(160deg, #eff6ff 0%, #f0fdfa 100%);
+  padding: 64px 0 48px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: center;
+}
+.heroTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -.03em;
+  margin-bottom: 12px;
+}
+.heroSub {
+  font-size: 1.0625rem;
+  color: var(--color-text-muted);
+  margin-bottom: 32px;
+}
+
+/* Search */
+.searchBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: 12px 20px;
+  max-width: 580px;
+  margin: 0 auto;
+  box-shadow: var(--shadow-md);
+  transition: border-color var(--dur) var(--ease);
+}
+.searchBar:focus-within { border-color: var(--color-primary); }
+.searchIcon { color: var(--color-text-faint); flex-shrink: 0; }
+.searchInput {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  font-family: var(--font);
+  color: var(--color-text);
+  background: transparent;
+}
+.searchInput::placeholder { color: var(--color-text-faint); }
+.clearBtn {
+  background: var(--color-bg-muted);
+  border: none;
+  border-radius: 50%;
+  width: 24px; height: 24px;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* Filter Row */
+.filterRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 28px 0 12px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.specialtyPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: var(--radius-full);
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1.5px solid var(--color-border);
+  background: var(--color-bg);
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: all var(--dur-fast) var(--ease);
+}
+.pill:hover { border-color: var(--color-primary); color: var(--color-primary); }
+.pillActive {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+/* Toggle */
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.toggleInput { display: none; }
+.toggleTrack {
+  width: 42px; height: 24px;
+  background: var(--color-border);
+  border-radius: var(--radius-full);
+  position: relative;
+  transition: background var(--dur) var(--ease);
+}
+.toggleTrack::after {
+  content: '';
+  position: absolute;
+  top: 3px; left: 3px;
+  width: 18px; height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform var(--dur) var(--ease);
+  box-shadow: var(--shadow-sm);
+}
+.toggleInput:checked + .toggleTrack { background: var(--color-primary); }
+.toggleInput:checked + .toggleTrack::after { transform: translateX(18px); }
+.toggleLabel { font-size: 0.875rem; font-weight: 500; color: var(--color-text-muted); white-space: nowrap; }
+
+/* Results */
+.resultCount {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-bottom: 24px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding-bottom: 80px;
+}
+
+/* Card */
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+  transition: all var(--dur) var(--ease);
+  cursor: pointer;
+}
+.card:hover {
+  box-shadow: var(--shadow-xl);
+  transform: translateY(-4px);
+  border-color: var(--blue-200);
+}
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+.avatar {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue-600), var(--teal-500));
+  color: #fff;
+  font-size: 1.125rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: .02em;
+}
+.availBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+}
+.availGreen { background: var(--green-50); color: var(--green-600); }
+.availGray  { background: var(--color-bg-muted); color: var(--color-text-faint); }
+.availDot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.docName {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--slate-900);
+}
+.docTitle {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+.specTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  background: var(--blue-50);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  width: fit-content;
+  margin: 2px 0;
+}
+.hospital {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+.hospital svg { margin-top: 2px; flex-shrink: 0; }
+.meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+  padding-top: 10px;
+  flex-wrap: wrap;
+}
+.nextSlot {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: var(--green-600);
+  font-weight: 500;
+}
+.nextSlot svg { flex-shrink: 0; }
+.cardBtn {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-top: 4px;
+}
+.card:hover .cardBtn { text-decoration: underline; }
+
+/* Empty */
+.empty {
+  text-align: center;
+  padding: 80px 0;
+  color: var(--color-text-muted);
+  font-size: 1.0625rem;
+}
+
+@media (max-width: 1024px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) {
+  .grid { grid-template-columns: 1fr; }
+  .filterRow { flex-direction: column; }
+  .heroTitle { font-size: 1.75rem; }
+}
