@@ -76,7 +76,7 @@ export default function Footer() {
         </div>
 
         <div className={styles.bottom}>
-          <p>© {new Date().getFullYear()} Maxcure Healthcare LTD. Founded by Dr. Siyam Bhuiyan. All Rights Reserved.</p>
+          <p>© {new Date().getFullYear()} Maxcure Healthcare LTD. Founded by Dr. Siam Bhuiyan. All Rights Reserved.</p>
           <p className={styles.bottomRight}>
             <Link href="/">Privacy Policy</Link>
             <Link href="/">Terms of Service</Link>
