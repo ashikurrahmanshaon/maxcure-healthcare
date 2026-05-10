@@ -240,17 +240,30 @@
   border: 3px solid #fff;
 }
 
-/* ====== RESPONSIVE ====== */
 @media (max-width: 1024px) {
   .navLinks { display: none; }
 }
 @media (max-width: 768px) {
   .hamburger { display: flex; }
   .mobileBottomNav { display: flex; }
-  .emergencyBtn span { display: none; }
+  /* Keep emergency btn fully visible on mobile — just tighten padding */
+  .emergencyBtn {
+    padding: 7px 11px;
+    font-size: 0.8125rem;
+  }
+  .emergencyBtn span { display: inline; }
+  /* Hide desktop-only elements */
   .btnConsult { display: none; }
 }
-@media (max-width: 480px) {
+@media (max-width: 420px) {
+  /* On very small screens, show only icon + abbreviated label */
+  .emergencyBtn span { display: none; }
+  .emergencyBtn {
+    padding: 8px 10px;
+    border-radius: 50%;
+    aspect-ratio: 1;
+  }
+  .emergencyDot::after { display: none; }
   .logoText { font-size: 0.9375rem; }
 }
 
