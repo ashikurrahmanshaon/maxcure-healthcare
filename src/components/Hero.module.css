@@ -83,6 +83,8 @@
   flex-wrap: wrap;
   margin-bottom: 48px;
 }
+.emergencyCta { color: #dc2626; border-color: #fecaca; }
+.emergencyCta:hover { background: #fef2f2; }
 .trustRow {
   display: flex;
   align-items: center;

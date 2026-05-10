@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import styles from './Hero.module.css';
+import { IconAmbulance, IconCheckCircle, IconStethoscope, IconArrowRight } from './Icons';
 
 const stats = [
   { num: '50,000+', label: 'Patients Served' },
@@ -33,9 +34,11 @@ export default function Hero() {
             <div className={styles.heroCtas}>
               <Link href="/doctors" className="btn btn-primary btn-lg">
                 Book a Consultation
+                <IconArrowRight size={18} />
               </Link>
-              <Link href="/services/ambulance" className="btn btn-ghost btn-lg">
-                🚑 Emergency Now
+              <Link href="/services/ambulance" className={`btn btn-ghost btn-lg ${styles.emergencyCta}`}>
+                <IconAmbulance size={18} />
+                Emergency Now
               </Link>
             </div>
 
@@ -48,7 +51,7 @@ export default function Hero() {
               </div>
               <div className={styles.trustText}>
                 <strong>50,000+ Happy Patients</strong>
-                Across Bangladesh & abroad
+                Across Bangladesh &amp; abroad
               </div>
               <div className={styles.dividerV}></div>
               <div className={styles.ratingRow}>
@@ -62,7 +65,9 @@ export default function Hero() {
           <div className={`${styles.heroVisual} animate-fade-up delay-200`}>
             {/* Floating card top-left */}
             <div className={`${styles.floatCard} ${styles.cardTopLeft}`}>
-              <div className={`${styles.floatCardIcon} ${styles.iconGreen}`}>✅</div>
+              <div className={`${styles.floatCardIcon} ${styles.iconGreen}`}>
+                <IconCheckCircle size={20} color="var(--green-600)" strokeWidth={2} />
+              </div>
               <div>
                 <div className={styles.floatCardNum}>98%</div>
                 <div className={styles.floatCardLabel}>Patient Satisfaction</div>
@@ -81,7 +86,9 @@ export default function Hero() {
 
             {/* Floating card bottom-right */}
             <div className={`${styles.floatCard} ${styles.cardBotRight}`}>
-              <div className={`${styles.floatCardIcon} ${styles.iconBlue}`}>🩺</div>
+              <div className={`${styles.floatCardIcon} ${styles.iconBlue}`}>
+                <IconStethoscope size={20} color="var(--blue-600)" strokeWidth={2} />
+              </div>
               <div>
                 <div className={styles.floatCardNum}>200+</div>
                 <div className={styles.floatCardLabel}>Verified Specialists</div>
