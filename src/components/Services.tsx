@@ -57,7 +57,7 @@ export default function Services() {
             <Link
               key={i}
               href={srv.href}
-              className={`${styles.card} animate-fade-up delay-${(i % 3) * 100}`}
+              className={`${styles.card} reveal reveal-delay-${(i % 4) + 1}`}
             >
               <div className={`${styles.cardIconWrap} ${styles[srv.color]}`}>
                 {srv.icon}
