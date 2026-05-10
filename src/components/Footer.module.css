@@ -12,7 +12,7 @@
 }
 
 /* Brand */
-.brand {}
+
 .logoRow {
   display: flex;
   align-items: center;
@@ -59,7 +59,7 @@
 .socialBtn:hover { background: var(--blue-600); color: #fff; border-color: var(--blue-600); }
 
 /* Columns */
-.col {}
+
 .colTitle {
   font-size: 0.8125rem;
   font-weight: 700;
